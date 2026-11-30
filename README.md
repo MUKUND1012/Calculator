@@ -105,7 +105,8 @@ PROGRAM:
 
 OUTPUT:
 
-![alt text](<Calculator/Screenshot 2026-11-26 195448.png>)
+![alt text](<Screenshot 2026-11-30 125829.png>)
+!
 
 
 RESULT
