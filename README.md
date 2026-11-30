@@ -105,7 +105,8 @@ PROGRAM:
 
 OUTPUT:
 
-![alt text](<Screenshot 2026-11-30 125829.png>)
+<img width="627" height="680" alt="Screenshot 2026-11-30 125829" src="https://github.com/user-attachments/assets/0977bc5f-6a29-499a-80be-6475719f0c77" />
+
 
 
 
