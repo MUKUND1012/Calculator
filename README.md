@@ -106,7 +106,7 @@ PROGRAM:
 OUTPUT:
 
 ![alt text](<Screenshot 2026-11-30 125829.png>)
-!
+
 
 
 RESULT
